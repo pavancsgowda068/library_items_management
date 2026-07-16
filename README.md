@@ -6,7 +6,7 @@ The system allows library items (Books and Magazines) to be borrowed and returne
 
 ---
 
-## ✨ Features
+##  Features
 
 - Add and manage library items (Books, Magazines)
 - Track item availability (borrowed / available)
@@ -17,7 +17,7 @@ The system allows library items (Books and Magazines) to be borrowed and returne
 
 ---
 
-## 🏗️ Project Structure / Class Design
+##  Project Structure / Class Design
 
 ### `library_items` (abstract class)
 Base class for all library items.
@@ -61,7 +61,7 @@ Base class for all library users.
 
 ---
 
-## 🧩 Class Hierarchy
+##  Class Hierarchy
 
 ```
 library_items (abstract)
@@ -75,7 +75,7 @@ users
 
 ---
 
-## ▶️ How to Run
+##  How to Run
 
 1. Clone the repository
    ```bash
@@ -95,7 +95,7 @@ users
 
 ---
 
-## 🖥️ Sample Output
+##  Sample Output
 
 ```
 *** BORROWED THE item: Java Programming ***
@@ -109,7 +109,7 @@ AVAILABLE false
 
 ---
 
-## 🚀 Future Improvements
+##  Future Improvements
 
 - Add file/database persistence (currently in-memory only)
 - Add due dates and fine calculation for late returns
@@ -119,7 +119,7 @@ AVAILABLE false
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Language:** Java (Core Java, OOP)
 - **Concepts Used:** Abstraction, Inheritance, Encapsulation, Polymorphism
