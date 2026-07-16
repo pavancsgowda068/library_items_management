@@ -1,6 +1,6 @@
 package library_management;
 
-public  class library_items {
+public abstract   class library_items {
     protected String item_id;
     protected String tittle;
     protected boolean is_available;
